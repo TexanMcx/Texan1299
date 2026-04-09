@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TexanMcx</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div id="loader" onclick="enter()">
+        <span class="enter-text">Tıklayarak Giriş Yap</span>
+    </div>
+
+    <video id="bg-video" autoplay muted loop playsinline>
+        <source src="video.mp4" type="video/mp4">
+    </video>
+    <div class="video-overlay"></div>
+
+    <div id="site" class="site-hidden">
+
+        <div class="left-panel">
+            <div class="logo-wrap">
+                <img src="avatar.png" alt="TexanMcx" class="avatar">
+                <h1 class="logo">TE<span>X</span>AN</h1>
+                <p class="logo-tagline">TexanMcx </p>
+            </div>
+            <div class="socials">
+                <a href="https://github.com/TexanMcx" target="_blank" title="GitHub">
+                    <i class="fab fa-github"></i>
+                </a>
+                <a href="https://www.instagram.com/celal_xs/" target="_blank" title="Instagram">
+                    <i class="fab fa-instagram"></i>
+                </a>
+                <a href="https://discord.gg/1299" target="_blank" title="Discord">
+                    <i class="fab fa-discord"></i>
+                </a>
+                <a href="https://www.youtube.com/@TexanMcx" target="_blank" title="youtube">
+                    <i class="fab fa-youtube"></i>
+                </a>
+            </div>
+        </div>
+
+        <div class="right-panel glass-panel">
+            <div class="panel-badge">Texan Lua</div>
+            <h2 class="panel-title">Dönüyor hep kendine dünya
+                Sormadı hiç hat'rımı asla
+                Kalbini gel kalbime yasla özlediysen
+            </h2>
+            <p class="panel-text">
+                Can Kardeşim Ulaş0x <3 <br>
+                    <span class="secret-trigger" onclick="showSecret()">&nbsp;</span>
+            </p>
+            <div class="panel-line"></div>
+            <p class="panel-quote">TexanMcx Discord Bot Developer
+                <br>
+                TexanMcx
+            </p>
+        </div>
+
+        <div id="secret-msg" class="hidden-msg">TexanMcx</div>
+
+        <div class="stats">
+            <span><i class="far fa-clock"></i> <span id="clock">00:00:00</span></span>
+            <span><i class="far fa-eye"></i> <span id="views">...</span></span>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
